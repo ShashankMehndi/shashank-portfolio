@@ -1,0 +1,8 @@
+.DS_Store
+*.orig
+node_modules/
+.vercel/
+.vercel
+_visual-qa/
+.playwright-mcp/
+.impeccable/

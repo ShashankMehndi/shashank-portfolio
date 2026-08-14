@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms · Shashank Mehndiratta</title>
+<meta name="description" content="Terms of use for shashank.tech, the personal site of Shashank Mehndiratta.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://shashank.tech/terms.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:300 500;font-display:swap;src:url('assets/fonts/inter.woff2') format('woff2');}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:500 800;font-display:swap;src:url('assets/fonts/inter-tight.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url('assets/fonts/jetbrains-mono.woff2') format('woff2');}
+*{box-sizing:border-box}
+html{background:#050508;scroll-behavior:smooth}
+body{margin:0;background:#050508;font-family:Inter,-apple-system,system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;color:rgba(190,193,235,.74)}
+
+/* TOP BAR — same chrome as the site */
+#topbar{position:fixed;top:0;left:0;right:0;z-index:11;display:flex;align-items:center;
+  justify-content:space-between;padding:18px max(22px,4vw);pointer-events:none;background:none}
+#topbar > *{pointer-events:auto}
+.frost{background:rgba(16,16,30,.42);border:1px solid rgba(207,210,255,.14);
+  backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);
+  box-shadow:0 10px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07)}
+#tbmark{display:flex;line-height:0;border-radius:9px;opacity:.92;
+  transition:opacity .25s,transform .25s}
+#tbmark:hover{opacity:1;transform:translateY(-1px)}
+#tbmark img{display:block;width:34px;height:34px;border-radius:9px;
+  border:1px solid rgba(207,210,255,.18)}
+#tbback{display:flex;align-items:center;gap:9px;border-radius:999px;padding:9px 16px;
+  text-decoration:none;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;
+  letter-spacing:.2em;text-transform:uppercase;color:rgba(207,210,255,.88);
+  transition:color .25s,border-color .25s,transform .25s}
+#tbback:hover{color:#eef0ff;border-color:rgba(237,111,92,.5);transform:translateY(-1px)}
+#tbback svg{width:14px;height:14px;stroke:#ed6f5c;fill:none;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+
+/* READING COLUMN */
+main{max-width:680px;margin:0 auto;padding:22vh 6vw 14vh}
+.eyebrow{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:400;
+  letter-spacing:.28em;text-transform:uppercase;color:rgba(139,143,229,.85);margin:0 0 1.6em}
+.eyebrow .edot{display:inline-block;width:5px;height:5px;border-radius:50%;background:#7b7ff7;
+  box-shadow:0 0 6px #7b7ff7;margin-right:.9em;vertical-align:1px;
+  animation:epulse 2.4s ease-in-out infinite}
+@keyframes epulse{0%,100%{opacity:.25}50%{opacity:1}}
+h1{font-family:'Inter Tight',Inter,sans-serif;color:#eef0ff;margin:0 0 .45em;font-weight:800;
+  line-height:1.05;letter-spacing:-.015em;font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.accent{color:#ed6f5c}
+.updated{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(139,143,229,.55);margin:0 0 3.4em}
+h2{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:400;
+  letter-spacing:.28em;text-transform:uppercase;color:rgba(139,143,229,.85);margin:3.2em 0 .9em}
+p{font-size:.98rem;font-weight:300;line-height:1.65;color:rgba(190,193,235,.74);margin:0 0 1.2em}
+a{color:rgba(207,210,255,.85);text-decoration:none;border-bottom:1px solid rgba(123,127,247,.4)}
+a:hover{color:#ed6f5c;border-color:#ed6f5c}
+.lede{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.55;color:rgba(207,210,255,.88);
+  margin-bottom:1.6em}
+
+/* FOOTER — same idiom as the site */
+footer{margin-top:6em;padding-top:2.4em;border-top:1px solid rgba(207,210,255,.1)}
+.sub{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.26em;
+  text-transform:uppercase;color:rgba(139,143,229,.6)}
+.legal{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(139,143,229,.42);margin-top:2.2em}
+
+@media(max-width:560px){
+  #topbar{padding:12px 14px}
+  #tbmark img{width:30px;height:30px}
+  #tbback span{display:none}
+  #tbback{padding:10px;gap:0}
+  main{padding:18vh 7vw 12vh}
+}
+</style>
+</head>
+<body>
+
+<header id="topbar">
+  <a id="tbmark" href="index.html" aria-label="Shashank Mehndiratta, home">
+    <img src="assets/favicon.svg" alt="" width="34" height="34">
+  </a>
+  <a id="tbback" class="frost" href="index.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    <span>Back to site</span>
+  </a>
+</header>
+
+<main>
+  <div class="eyebrow"><span class="edot"></span>Terms</div>
+  <h1>Terms of use<span class="accent">.</span></h1>
+  <p class="updated">Last updated 14 August 2026</p>
+
+  <p class="lede">This is the personal site of Shashank Mehndiratta. By reading it you agree to
+     the terms below. They are short, and they are written to be understood.</p>
+
+  <h2>What this site is</h2>
+  <p>It presents who I am and what I have built. Nothing on it is an offer, a quote, a contract,
+     or professional advice. If we are going to work together, that happens in a signed agreement
+     between us, not on this page.</p>
+  <p>I keep the content accurate, but I make no guarantee that every detail is current. Roles,
+     ventures, and capabilities change.</p>
+
+  <h2>Ownership</h2>
+  <p>Everything here is my original work: the layered WebGL composition, the GLSL shaders, the
+     scroll choreography, the visual design, and all written copy. It is protected by copyright.</p>
+  <p>No permission is granted to copy, adapt, redistribute, mirror, or reuse any part of it, in
+     whole or in part, by any means. That expressly includes automated extraction for training
+     machine-learning models. If you want to use something, ask me first.</p>
+
+  <h2>Links to other places</h2>
+  <p>This site links out to LinkedIn and GitHub. Those are not mine to control, and I am not
+     responsible for what appears on them or what they do with your visit. Their terms apply once
+     you leave here.</p>
+
+  <h2>Availability</h2>
+  <p>The site is provided as it is. I do not promise it will always be reachable, error free, or
+     unchanged. I may edit, restructure, or take down any part of it at any time without notice.</p>
+
+  <h2>Liability</h2>
+  <p>To the extent the law allows, I am not liable for any loss arising from your use of this
+     site or from anything you rely on here. Nothing in these terms limits liability that cannot
+     legally be limited.</p>
+
+  <h2>Governing law</h2>
+  <p>These terms are governed by the laws of India, and the courts of Delhi have exclusive
+     jurisdiction over any dispute arising from them.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about these terms, or about using anything here, go to
+     <a href="mailto:iamshank99@gmail.com">iamshank99@gmail.com</a>. I read and reply myself.</p>
+
+  <footer>
+    <div class="sub"><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> ·
+      <a href="mailto:iamshank99@gmail.com">Contact</a></div>
+    <div class="legal">© 2026 Shashank Mehndiratta. All rights reserved.</div>
+  </footer>
+</main>
+
+</body>
+</html>

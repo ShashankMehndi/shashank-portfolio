@@ -1,0 +1,9 @@
+Copyright (c) 2026 Shashank Mehndiratta. All rights reserved.
+
+This website, including its layered WebGL composition, GLSL shaders,
+scroll choreography, visual design, and written copy, is original work.
+No permission is granted to copy, adapt, redistribute, mirror, or use
+any part of it, in whole or in part, by any means, including automated
+extraction for machine-learning training.
+
+Enquiries: iamshank99@gmail.com
